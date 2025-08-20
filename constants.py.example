@@ -1,0 +1,3 @@
+# Create a constants.py file to define constants for your application.
+# add your OpenAI API key as below.Uncomment the line to use it.
+#openai_key = add key here
